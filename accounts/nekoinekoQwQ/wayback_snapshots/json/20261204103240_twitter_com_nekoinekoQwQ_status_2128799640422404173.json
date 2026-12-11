@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2128505789446824133",
+    "created_at": "2026-12-04T10:32:40.000Z",
+    "display_text_range": [
+      20,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:32:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128799640422404173"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 19,
+          "id": "2043690935784210432",
+          "start": 10,
+          "username": "vinipp27"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128799640422404173",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128754410625097799",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @vinipp27 唉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2128505789446824133",
+        "created_at": "2026-12-04T10:32:40.000Z",
+        "display_text_range": [
+          20,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:32:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128799640422404173"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 19,
+              "id": "2043690935784210432",
+              "start": 10,
+              "username": "vinipp27"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128799640422404173",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128754410625097799",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @vinipp27 唉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2128505789446824133",
+        "created_at": "2026-12-04T07:32:56.000Z",
+        "display_text_range": [
+          10,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:32:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128754410625097799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2043690935784210432",
+              "start": 0,
+              "username": "vinipp27"
+            },
+            {
+              "end": 23,
+              "id": "1948326838125903872",
+              "start": 10,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128754410625097799",
+        "in_reply_to_user_id": "2043690935784210432",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128505789446824133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vinipp27 @nekoinekoQwQ 就是你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128799640422404173",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1030,
+          "following_count": 15,
+          "like_count": 4713,
+          "listed_count": 3,
+          "media_count": 361,
+          "tweet_count": 10812
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "求关注啊😭😭😭，你们想发什么都可以给我私信，快无聊死了😭😭😭😭，想聊啥我都可以",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2128798351911223539",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239,
+          "following_count": 319,
+          "like_count": 2030,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1725
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-13T14:01:38.000Z",
+        "description": "我们的关系好像一直在靠蓝v维系",
+        "id": "2043690935784210432",
+        "is_identity_verified": false,
+        "location": "波普之星",
+        "most_recent_tweet_id": "2128795612309340327",
+        "name": "星之卡比",
+        "pinned_tweet_id": "2121838103606280572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043690935784210432/1793548339",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043691217251454977/-QoJ9iLb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5744,
+          "following_count": 4617,
+          "like_count": 52090,
+          "listed_count": 9,
+          "media_count": 176,
+          "tweet_count": 35490
+        },
+        "url": "",
+        "username": "vinipp27",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2109258662594355276",
+    "created_at": "2026-10-13T02:14:23.000Z",
+    "display_text_range": [
+      13,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T03:14:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109830075722141876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2090808087812915201",
+          "start": 0,
+          "username": "tianyuli789"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109830075722141876",
+    "in_reply_to_user_id": "2090808087812915201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109258662594355276",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tianyuli789 这是真的啊 我高中每次请假都是因为我前任和我闹。，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2109258662594355276",
+        "created_at": "2026-10-13T02:14:23.000Z",
+        "display_text_range": [
+          13,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T03:14:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109830075722141876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2090808087812915201",
+              "start": 0,
+              "username": "tianyuli789"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109830075722141876",
+        "in_reply_to_user_id": "2090808087812915201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109258662594355276",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tianyuli789 这是真的啊 我高中每次请假都是因为我前任和我闹。，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090808087812915201",
+        "conversation_id": "2109258662594355276",
+        "created_at": "2026-10-11T12:23:47.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:23:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109258662594355276"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109258662594355276",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 140616,
+          "like_count": 3403,
+          "quote_count": 31,
+          "reply_count": 329,
+          "retweet_count": 152
+        },
+        "reply_settings": "everyone",
+        "text": "你去惹高中生吧，你去和她闹脾气，你们闹到凌晨，最后你爽了，你一觉睡到中午起，你觉得没关系，但是她需要擦擦眼泪收拾好心情第二天早上六点爬起来去上学，白天还要用自己睡眠不足的大脑控制自己别去想你说过的话"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109830075722141876",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 837,
+          "following_count": 13,
+          "like_count": 2890,
+          "listed_count": 1,
+          "media_count": 267,
+          "tweet_count": 8239
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T14:28:44.000Z",
+        "description": "防走丢～@8ltos\nhttps://t.co/J5ZfwCmpEk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 4,
+                "username": "8ltos"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ckbczt/clo",
+                "end": 34,
+                "expanded_url": "https://ngl.link/ckbczt/clo",
+                "start": 11,
+                "url": "https://t.co/J5ZfwCmpEk"
+              }
+            ]
+          }
+        },
+        "id": "2090808087812915201",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109592339802910796",
+        "name": "天雨栗",
+        "pinned_tweet_id": "2109133281140859267",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090808087812915201/1791556950",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108881448807849984/xo713H4S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 12,
+          "like_count": 877,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 200
+        },
+        "url": "",
+        "username": "tianyuli789",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

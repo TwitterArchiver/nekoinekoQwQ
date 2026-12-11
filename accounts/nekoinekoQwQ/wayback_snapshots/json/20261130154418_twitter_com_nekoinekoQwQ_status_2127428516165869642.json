@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2127400851203559923",
+    "created_at": "2026-11-30T15:44:18.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:44:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127428516165869642"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1832269611599097856",
+          "start": 0,
+          "username": "LongZ58840"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127428516165869642",
+    "in_reply_to_user_id": "1832269611599097856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127427794548220359",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LongZ58840 你来了呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 320,
+        "media_key": "16_2127427618567794688",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYYkJcIWsAAIRjc.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYYkJcIWsAAIRjc.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2127400851203559923",
+        "created_at": "2026-11-30T15:44:18.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:44:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127428516165869642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1832269611599097856",
+              "start": 0,
+              "username": "LongZ58840"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127428516165869642",
+        "in_reply_to_user_id": "1832269611599097856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127427794548220359",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LongZ58840 你来了呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127427618567794688"
+          ]
+        },
+        "author_id": "1832269611599097856",
+        "conversation_id": "2127400851203559923",
+        "created_at": "2026-11-30T15:41:26.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:41:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127427794548220359"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Oh0cyBTjq",
+              "end": 45,
+              "expanded_url": "https://x.com/LongZ58840/status/2127427794548220359/photo/1",
+              "media_key": "16_2127427618567794688",
+              "start": 22,
+              "url": "https://t.co/9Oh0cyBTjq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127427794548220359",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2127427618567794688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127400851203559923",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 那就好好休息吧 https://t.co/9Oh0cyBTjq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127428516165869642",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 14,
+          "like_count": 4492,
+          "listed_count": 3,
+          "media_count": 350,
+          "tweet_count": 10494
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-07T04:08:24.000Z",
+        "description": "我还是个小孩子，高高兴兴才好啊(上线时间随机)",
+        "id": "1832269611599097856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127428244387348759",
+        "name": "白告",
+        "pinned_tweet_id": "2126713247071932815",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832269611599097856/1740849607",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122895027315589120/Ku8ZtjEv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 0,
+          "like_count": 27,
+          "listed_count": 0,
+          "media_count": 416,
+          "tweet_count": 441
+        },
+        "url": "",
+        "username": "LongZ58840",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

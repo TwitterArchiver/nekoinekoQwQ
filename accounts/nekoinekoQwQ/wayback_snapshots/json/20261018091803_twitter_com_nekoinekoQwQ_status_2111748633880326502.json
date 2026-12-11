@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111736400592982362",
+    "created_at": "2026-10-18T09:18:03.000Z",
+    "display_text_range": [
+      18,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T10:18:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111748633880326502"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 17,
+          "id": "2082051447630565377",
+          "start": 10,
+          "username": "nlwqtm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111748633880326502",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111747801810141613",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @nlwqtm 我经常这样 因为我会忘记关"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111736400592982362",
+        "created_at": "2026-10-18T09:18:03.000Z",
+        "display_text_range": [
+          18,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:18:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111748633880326502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 17,
+              "id": "2082051447630565377",
+              "start": 10,
+              "username": "nlwqtm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111748633880326502",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111747801810141613",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @nlwqtm 我经常这样 因为我会忘记关"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2111736400592982362",
+        "created_at": "2026-10-18T09:14:44.000Z",
+        "display_text_range": [
+          8,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:14:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111747801810141613"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2082051447630565377",
+              "start": 0,
+              "username": "nlwqtm"
+            },
+            {
+              "end": 21,
+              "id": "1948326838125903872",
+              "start": 8,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111747801810141613",
+        "in_reply_to_user_id": "2082051447630565377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111736400592982362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nlwqtm @nekoinekoQwQ 会的，而且会坐牢 •͈ ₃ •͈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111748633880326502",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 878,
+          "following_count": 13,
+          "like_count": 3266,
+          "listed_count": 2,
+          "media_count": 291,
+          "tweet_count": 9055
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2111748139564536303",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 481,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T10:32:02.000Z",
+        "description": "碎碎念。",
+        "id": "2082051447630565377",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111739277503848597",
+        "name": "忧",
+        "pinned_tweet_id": "2107385062681727068",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082051447630565377/1791308140",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107204748554403840/dFYu228P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 1,
+          "like_count": 364,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 112
+        },
+        "url": "",
+        "username": "nlwqtm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

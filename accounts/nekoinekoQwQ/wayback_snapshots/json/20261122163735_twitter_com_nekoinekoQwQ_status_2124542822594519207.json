@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2124285070848483696",
+    "created_at": "2026-11-22T16:37:35.000Z",
+    "display_text_range": [
+      8,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:37:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124542822594519207"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "983368796839792640",
+          "start": 0,
+          "username": "juutzs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124542822594519207",
+    "in_reply_to_user_id": "983368796839792640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124285070848483696",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@juutzs 我什么时候能拍出这种照片？"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13117,
+        "height": 576,
+        "media_key": "13_2124285053018517504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124285053018517504/img/TTKly9TLg6DnO7Eo.jpg",
+        "public_metrics": {
+          "view_count": 2635
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124285053018517504/vid/avc1/356x270/I1Wa6Ir5jpnN2VoT.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124285053018517504/vid/avc1/474x360/EXTyk_qrrzlwHhsH.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124285053018517504/vid/avc1/760x576/juDuh-x9U6Fvbdiv.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124285053018517504/pl/H3LPgtZG_S93C54l.m3u8"
+          }
+        ],
+        "width": 760
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2124285070848483696",
+        "created_at": "2026-11-22T16:37:35.000Z",
+        "display_text_range": [
+          8,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:37:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124542822594519207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "983368796839792640",
+              "start": 0,
+              "username": "juutzs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124542822594519207",
+        "in_reply_to_user_id": "983368796839792640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124285070848483696",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@juutzs 我什么时候能拍出这种照片？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124285053018517504"
+          ]
+        },
+        "author_id": "983368796839792640",
+        "conversation_id": "2124285070848483696",
+        "created_at": "2026-11-21T23:33:22.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:33:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124285070848483696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lsrPpuHNhi",
+              "end": 27,
+              "expanded_url": "https://x.com/juutzs/status/2124285070848483696/video/1",
+              "media_key": "13_2124285053018517504",
+              "start": 4,
+              "url": "https://t.co/lsrPpuHNhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124285070848483696",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2124285053018517504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 9747,
+          "like_count": 562,
+          "quote_count": 9,
+          "reply_count": 5,
+          "retweet_count": 144
+        },
+        "reply_settings": "everyone",
+        "text": "❤️🩷 https://t.co/lsrPpuHNhi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124542822594519207",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 983,
+          "following_count": 14,
+          "like_count": 4330,
+          "listed_count": 3,
+          "media_count": 341,
+          "tweet_count": 10223
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-09T15:39:26.000Z",
+        "description": "",
+        "id": "983368796839792640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124542763324867007",
+        "name": "ju",
+        "pinned_tweet_id": "2097273427786702928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/983368796839792640/1787502323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114717231472893952/SnrBJN7E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12336,
+          "following_count": 668,
+          "like_count": 11337,
+          "listed_count": 17,
+          "media_count": 165,
+          "tweet_count": 14194
+        },
+        "url": "",
+        "username": "juutzs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

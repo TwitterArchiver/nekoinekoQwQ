@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2064245952983220577",
+    "created_at": "2026-10-15T14:16:25.000Z",
+    "display_text_range": [
+      8,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:16:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110736555849732536"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2099830498428366848",
+          "start": 0,
+          "username": "cczsmd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110736555849732536",
+    "in_reply_to_user_id": "2099830498428366848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110652102276231576",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cczsmd 现在爱打瓦，但是耳洞增生带不了耳机，所以不打游戏了现在"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2064245952983220577",
+        "created_at": "2026-10-15T14:16:25.000Z",
+        "display_text_range": [
+          8,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:16:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110736555849732536"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2099830498428366848",
+              "start": 0,
+              "username": "cczsmd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110736555849732536",
+        "in_reply_to_user_id": "2099830498428366848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110652102276231576",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cczsmd 现在爱打瓦，但是耳洞增生带不了耳机，所以不打游戏了现在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099830498428366848",
+        "conversation_id": "2064245952983220577",
+        "created_at": "2026-10-15T08:40:49.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:40:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110652102276231576"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110652102276231576",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2064245952983220577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 你都打什么游戏的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110736555849732536",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 859,
+          "following_count": 13,
+          "like_count": 3066,
+          "listed_count": 2,
+          "media_count": 277,
+          "tweet_count": 8563
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T12:04:28.000Z",
+        "description": "男生在读高二\n不约\n不聊黄\n心向祖国",
+        "id": "2099830498428366848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110653275041350022",
+        "name": "yu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099830498428366848/1791822143",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109681089979752448/huddZc0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 78,
+          "like_count": 235,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 123
+        },
+        "url": "",
+        "username": "cczsmd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

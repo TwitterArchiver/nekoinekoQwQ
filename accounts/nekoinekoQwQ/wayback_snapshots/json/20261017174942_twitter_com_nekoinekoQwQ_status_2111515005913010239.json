@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111475178228379758",
+    "created_at": "2026-10-17T17:49:42.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:49:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111515005913010239"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1862825645824507904",
+          "start": 0,
+          "username": "ThanksuTrump"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111515005913010239",
+    "in_reply_to_user_id": "1862825645824507904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111512291053392025",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ThanksuTrump 是呀(*´ω｀*)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111475178228379758",
+        "created_at": "2026-10-17T17:49:42.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:49:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111515005913010239"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1862825645824507904",
+              "start": 0,
+              "username": "ThanksuTrump"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111515005913010239",
+        "in_reply_to_user_id": "1862825645824507904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111512291053392025",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ThanksuTrump 是呀(*´ω｀*)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862825645824507904",
+        "conversation_id": "2111475178228379758",
+        "created_at": "2026-10-17T17:38:54.000Z",
+        "display_text_range": [
+          14,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:38:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111512291053392025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111512291053392025",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111475178228379758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 这片蓝天真让人觉得轻松，云朵也显得特别柔软。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111515005913010239",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 13,
+          "like_count": 3194,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8912
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-30T11:47:10.000Z",
+        "description": "P+账号目标每日和蓝朋友互动三百次｜互关涨粉插件 https://t.co/bqMGr3Irhj｜群 https://t.co/lzCH3ZLOum (骗子多不要相信私聊)｜爱好寻找Alpha｜超级个体 Ai X Crypto｜既懂投资，又懂投机｜看得远，出手准。｜一年出手两三次足矣",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/i/status/20643…",
+                "end": 48,
+                "expanded_url": "http://x.com/i/status/2064367294088888376",
+                "start": 25,
+                "url": "https://t.co/bqMGr3Irhj"
+              },
+              {
+                "display_url": "t.me/+ZWVcAmte3tlmZ…",
+                "end": 74,
+                "expanded_url": "https://t.me/+ZWVcAmte3tlmZjky",
+                "start": 51,
+                "url": "https://t.co/lzCH3ZLOum"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ZWVcAmte3tlmZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ZWVcAmte3tlmZjky",
+                "start": 0,
+                "url": "https://t.co/lzCH3ZLOum"
+              }
+            ]
+          }
+        },
+        "id": "1862825645824507904",
+        "is_identity_verified": false,
+        "location": "距离你0.08km",
+        "most_recent_tweet_id": "2111514988296933417",
+        "name": "猫投鹰 (鹰哥)",
+        "pinned_tweet_id": "2099870768788365697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862825645824507904/1759664907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061283513970860032/Ndq5Vqxe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33952,
+          "following_count": 32432,
+          "like_count": 144074,
+          "listed_count": 33,
+          "media_count": 937,
+          "tweet_count": 29427
+        },
+        "url": "https://t.co/lzCH3ZLOum",
+        "username": "ThanksuTrump",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

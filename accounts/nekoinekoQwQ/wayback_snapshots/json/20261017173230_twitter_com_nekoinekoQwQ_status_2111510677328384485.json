@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111378255383339166",
+    "created_at": "2026-10-17T17:32:30.000Z",
+    "display_text_range": [
+      19,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:32:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111510677328384485"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 18,
+          "id": "1961496657511796736",
+          "start": 10,
+          "username": "jiyz022"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111510677328384485",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111510303934726156",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @jiyz022 有点猎奇了，我感觉鱼类看着很吓人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111378255383339166",
+        "created_at": "2026-10-17T17:32:30.000Z",
+        "display_text_range": [
+          19,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:32:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111510677328384485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 18,
+              "id": "1961496657511796736",
+              "start": 10,
+              "username": "jiyz022"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111510677328384485",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111510303934726156",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @jiyz022 有点猎奇了，我感觉鱼类看着很吓人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2111378255383339166",
+        "created_at": "2026-10-17T17:31:01.000Z",
+        "display_text_range": [
+          9,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:31:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111510303934726156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1961496657511796736",
+              "start": 0,
+              "username": "jiyz022"
+            },
+            {
+              "end": 22,
+              "id": "1948326838125903872",
+              "start": 9,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111510303934726156",
+        "in_reply_to_user_id": "1961496657511796736",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111378255383339166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiyz022 @nekoinekoQwQ 双向奔赴(ಡωಡ)hiahiahia"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111510677328384485",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 13,
+          "like_count": 3191,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8903
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2111510571774619925",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 430,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 312
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-29T18:30:35.000Z",
+        "description": "普通大学生，偶尔抽象，持续进化。\n用 AI 搞钱，用健身续命，用自律对抗人类本能。\n小店传送门: https://t.co/Jq1flVg7EF",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "aiddjiy.top",
+                "end": 72,
+                "expanded_url": "http://aiddjiy.top",
+                "start": 49,
+                "url": "https://t.co/Jq1flVg7EF"
+              }
+            ]
+          }
+        },
+        "id": "1961496657511796736",
+        "is_identity_verified": false,
+        "location": "距离你0.01公里",
+        "most_recent_tweet_id": "2111510364722733281",
+        "name": "Didou",
+        "pinned_tweet_id": "2103325326755647844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961496657511796736/1756498212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111154818513502208/KjRbcntu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1457,
+          "following_count": 1423,
+          "like_count": 6907,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 6059
+        },
+        "url": "",
+        "username": "jiyz022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

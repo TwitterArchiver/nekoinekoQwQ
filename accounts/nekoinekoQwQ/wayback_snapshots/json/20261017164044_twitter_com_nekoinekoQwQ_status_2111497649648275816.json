@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111395954167554163",
+    "created_at": "2026-10-17T16:40:44.000Z",
+    "display_text_range": [
+      23,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:40:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111497649648275816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 22,
+          "id": "2044408626291355648",
+          "start": 10,
+          "username": "xiaochouhao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111497649648275816",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111496894816162293",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @xiaochouhao 大晚上不要逗我笑。。(●`ε´●)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111395954167554163",
+        "created_at": "2026-10-17T16:40:44.000Z",
+        "display_text_range": [
+          23,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111497649648275816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 22,
+              "id": "2044408626291355648",
+              "start": 10,
+              "username": "xiaochouhao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111497649648275816",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111496894816162293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @xiaochouhao 大晚上不要逗我笑。。(●`ε´●)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2111395954167554163",
+        "created_at": "2026-10-17T16:37:44.000Z",
+        "display_text_range": [
+          13,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111496894816162293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2044408626291355648",
+              "start": 0,
+              "username": "xiaochouhao"
+            },
+            {
+              "end": 26,
+              "id": "1948326838125903872",
+              "start": 13,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111496894816162293",
+        "in_reply_to_user_id": "2044408626291355648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111395954167554163",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaochouhao @nekoinekoQwQ 我要是拿这个吃饭，肯定得喷的到处都是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111497649648275816",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 13,
+          "like_count": 3169,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8854
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2111497460128653606",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 412,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 267
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T13:33:06.000Z",
+        "description": "AI 新手玩家🤖\n投资探索选手｜不荐股不理财建议⚠️\n诚信互关｜来必回💌\n沉迷各大抽象评论区，抽象梗图爱好者\n奶蛙忠实拥护者\n冷知识产出家🗣️",
+        "id": "2044408626291355648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111492514171732350",
+        "name": "小丑",
+        "pinned_tweet_id": "2110608443883360761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044408626291355648/1791513416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108386194962915328/_psyn2-S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3509,
+          "following_count": 3588,
+          "like_count": 6323,
+          "listed_count": 1,
+          "media_count": 215,
+          "tweet_count": 4524
+        },
+        "url": "",
+        "username": "xiaochouhao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2108507443454181578",
+    "created_at": "2026-10-11T17:29:25.000Z",
+    "display_text_range": [
+      13,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T18:29:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109335575555940395"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2083206517650857984",
+          "start": 0,
+          "username": "Seraskia111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109335575555940395",
+    "in_reply_to_user_id": "2083206517650857984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108507443454181578",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Seraskia111 看到你还有在更新真好呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2108507443454181578",
+        "created_at": "2026-10-11T17:29:25.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:29:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109335575555940395"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083206517650857984",
+              "start": 0,
+              "username": "Seraskia111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109335575555940395",
+        "in_reply_to_user_id": "2083206517650857984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108507443454181578",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Seraskia111 看到你还有在更新真好呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083206517650857984",
+        "conversation_id": "2108507443454181578",
+        "created_at": "2026-10-09T10:38:43.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:38:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108507443454181578"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108507443454181578",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 140,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "中国人学语言千万不要用应试教育的刷题硬背的逻辑\n语言是一门艺术，世上另一群人认识世界的载体。当你去研究语言的发展沿革、词根词源，真的会觉得语言特别有意思。星期的词汇里藏着古代神祇的名字，一些词汇的含义由古代的民俗发展延伸而来。词汇处处的体现古代的人们如何认知这个世界"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109335575555940395",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 816,
+          "following_count": 13,
+          "like_count": 2828,
+          "listed_count": 1,
+          "media_count": 264,
+          "tweet_count": 8172
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-31T15:03:20.000Z",
+        "description": "欢迎互fo私信～欢迎找我聊天碎碎念或者deeptalk呀！\n喜欢打游戏、史诗文学、哲学和历史文化，还有和有趣的灵魂交流\n\n希望你今天也开心呀❤️",
+        "id": "2083206517650857984",
+        "is_identity_verified": false,
+        "location": "Ithaca",
+        "most_recent_tweet_id": "2109280032560738671",
+        "name": "Seraskia",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083206517650857984/1787235540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090443490580996096/UaeEzQxe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58,
+          "following_count": 205,
+          "like_count": 3565,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 1025
+        },
+        "url": "",
+        "username": "Seraskia111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

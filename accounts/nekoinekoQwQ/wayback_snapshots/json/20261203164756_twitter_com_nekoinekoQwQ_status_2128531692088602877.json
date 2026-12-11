@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2128531692088602877",
+    "created_at": "2026-12-03T16:47:56.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:47:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128531692088602877"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/quqiin/status/…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/quqiin/status/2128394589027418218",
+          "start": 10,
+          "url": "https://t.co/RCVHp1z3cO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128531692088602877",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128394589027418218",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "喂喂喂后男友你人呢 https://t.co/RCVHp1z3cO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1177,
+        "media_key": "3_2128394580169027584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmTmAzXcAAPidi.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2128531692088602877",
+        "created_at": "2026-12-03T16:47:56.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128531692088602877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/quqiin/status/…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/quqiin/status/2128394589027418218",
+              "start": 10,
+              "url": "https://t.co/RCVHp1z3cO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128531692088602877",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128394589027418218",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "喂喂喂后男友你人呢 https://t.co/RCVHp1z3cO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128394580169027584"
+          ]
+        },
+        "author_id": "1510263058421084160",
+        "conversation_id": "2128394589027418218",
+        "created_at": "2026-12-03T07:43:08.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128394589027418218"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C1Mn1NAhc3",
+              "end": 31,
+              "expanded_url": "https://x.com/QuQiin/status/2128394589027418218/photo/1",
+              "media_key": "3_2128394580169027584",
+              "start": 8,
+              "url": "https://t.co/C1Mn1NAhc3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128394589027418218",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128394580169027584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 5569,
+          "like_count": 222,
+          "quote_count": 6,
+          "reply_count": 3,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "我对我后男友: https://t.co/C1Mn1NAhc3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128531692088602877",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 15,
+          "like_count": 4663,
+          "listed_count": 3,
+          "media_count": 359,
+          "tweet_count": 10702
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-02T14:29:15.000Z",
+        "description": "这个账号的使用者是一只低精力兔",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/quqiinn",
+                "end": 23,
+                "expanded_url": "https://ngl.link/quqiinn",
+                "start": 0,
+                "url": "https://t.co/y9TcJRxXcL"
+              }
+            ]
+          }
+        },
+        "id": "1510263058421084160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128447990268342310",
+        "name": "兔子大王",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510263058421084160/1759772993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126639936652865536/ADU_Y2_m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 23,
+          "like_count": 2617,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 441
+        },
+        "url": "https://t.co/y9TcJRxXcL",
+        "username": "QuQiin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

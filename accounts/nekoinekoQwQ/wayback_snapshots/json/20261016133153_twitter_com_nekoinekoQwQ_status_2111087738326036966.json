@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2110781325716373999",
+    "created_at": "2026-10-16T13:31:53.000Z",
+    "display_text_range": [
+      25,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:31:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111087738326036966"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 24,
+          "id": "2098823008022671360",
+          "start": 10,
+          "username": "DearDoll_Love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111087738326036966",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110996748944449878",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @DearDoll_Love 哈哈哈哈哈哈哈哈哈哈 mj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2110781325716373999",
+        "created_at": "2026-10-16T13:31:53.000Z",
+        "display_text_range": [
+          25,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:31:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111087738326036966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 24,
+              "id": "2098823008022671360",
+              "start": 10,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111087738326036966",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110996748944449878",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @DearDoll_Love 哈哈哈哈哈哈哈哈哈哈 mj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2110781325716373999",
+        "created_at": "2026-10-16T07:30:20.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:30:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110996748944449878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098823008022671360",
+              "start": 0,
+              "username": "DearDoll_Love"
+            },
+            {
+              "end": 28,
+              "id": "1948326838125903872",
+              "start": 15,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110996748944449878",
+        "in_reply_to_user_id": "2098823008022671360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110781325716373999",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DearDoll_Love @nekoinekoQwQ 好入机啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111087738326036966",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 857,
+          "following_count": 13,
+          "like_count": 3106,
+          "listed_count": 2,
+          "media_count": 279,
+          "tweet_count": 8647
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2110996748944449878",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 381,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:16:59.000Z",
+        "description": "原来我们都如此可爱的存在着\n严格遵守X规则 我是真人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FreeXOvO.t.me",
+                "end": 23,
+                "expanded_url": "http://FreeXOvO.t.me",
+                "start": 0,
+                "url": "https://t.co/zil6ucftLz"
+              }
+            ]
+          }
+        },
+        "id": "2098823008022671360",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2111083193365680369",
+        "name": "FreeX",
+        "pinned_tweet_id": "2108932950465339868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098823008022671360/1791781029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104886438827536384/ikqjGx29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18969,
+          "following_count": 2,
+          "like_count": 1002,
+          "listed_count": 11,
+          "media_count": 93,
+          "tweet_count": 430
+        },
+        "url": "https://t.co/zil6ucftLz",
+        "username": "DearDoll_Love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

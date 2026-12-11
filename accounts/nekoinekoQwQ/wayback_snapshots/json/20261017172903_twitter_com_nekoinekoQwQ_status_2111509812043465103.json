@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111154753418023166",
+    "created_at": "2026-10-17T17:29:03.000Z",
+    "display_text_range": [
+      21,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:29:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111509812043465103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 20,
+          "id": "1427981456333279232",
+          "start": 10,
+          "username": "nine9vive"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111509812043465103",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111509363575984311",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @nine9vive 给人砸死了(╥﹏╥)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111154753418023166",
+        "created_at": "2026-10-17T17:29:03.000Z",
+        "display_text_range": [
+          21,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:29:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111509812043465103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 20,
+              "id": "1427981456333279232",
+              "start": 10,
+              "username": "nine9vive"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111509812043465103",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111509363575984311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @nine9vive 给人砸死了(╥﹏╥)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2111154753418023166",
+        "created_at": "2026-10-17T17:27:16.000Z",
+        "display_text_range": [
+          11,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:27:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111509363575984311"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1427981456333279232",
+              "start": 0,
+              "username": "nine9vive"
+            },
+            {
+              "end": 24,
+              "id": "1948326838125903872",
+              "start": 11,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111509363575984311",
+        "in_reply_to_user_id": "1427981456333279232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111154753418023166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nine9vive @nekoinekoQwQ 我去，atm机有力气"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111509812043465103",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 13,
+          "like_count": 3191,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8902
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2111509679780270501",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 429,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 307
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-18T13:11:34.000Z",
+        "description": "正在努力学习AI｜投资\n薄肌｜AI｜基金｜A股｜美股｜加密货币｜WEB3\n曾经A股一路亏损50%\n现A股美股摸爬滚打",
+        "id": "1427981456333279232",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111508694085308662",
+        "name": "胖虎Nine（薄肌养成版）",
+        "pinned_tweet_id": "2110304397888803282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1427981456333279232/1791365592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106646193891901440/yakUyFYN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3308,
+          "following_count": 2960,
+          "like_count": 8783,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 6531
+        },
+        "url": "",
+        "username": "nine9vive",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

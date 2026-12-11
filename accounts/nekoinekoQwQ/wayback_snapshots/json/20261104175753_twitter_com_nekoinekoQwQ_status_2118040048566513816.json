@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2118036660395159807",
+    "created_at": "2026-11-04T17:57:53.000Z",
+    "display_text_range": [
+      15,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T18:57:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118040048566513816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1835719269314711552",
+          "start": 0,
+          "username": "520saber17265"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118040048566513816",
+    "in_reply_to_user_id": "1835719269314711552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118039754637791635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@520saber17265 这是黑白居居~(¯▽¯~)~"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2118036660395159807",
+        "created_at": "2026-11-04T17:57:53.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:57:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118040048566513816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1835719269314711552",
+              "start": 0,
+              "username": "520saber17265"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118040048566513816",
+        "in_reply_to_user_id": "1835719269314711552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118039754637791635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@520saber17265 这是黑白居居~(¯▽¯~)~"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1835719269314711552",
+        "conversation_id": "2118036660395159807",
+        "created_at": "2026-11-04T17:56:43.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118039754637791635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118039754637791635",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118036660395159807",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 未识别到熊脸"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118040048566513816",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 14,
+          "like_count": 3974,
+          "listed_count": 3,
+          "media_count": 319,
+          "tweet_count": 9660
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-16T16:36:01.000Z",
+        "description": "ow白金4探底选手，是拉玛刹雾子小手子😭（我是傻逼二次元🤓）3400实力选手，是蛇兜的主人，植物人百豪纲哈基鸣仙人兜大手子胖宝宝虎皮小手子，可代段位武斗国标",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hyrz.qq.com/m/m202003/",
+                "end": 23,
+                "expanded_url": "https://hyrz.qq.com/m/m202003/",
+                "start": 0,
+                "url": "https://t.co/t9QinYcJdJ"
+              }
+            ]
+          }
+        },
+        "id": "1835719269314711552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118039754637791635",
+        "name": "药师兜【仙人模式】",
+        "pinned_tweet_id": "2117310156065173697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1835719269314711552/1726597624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033943111391711235/xScZcccc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 162,
+          "like_count": 3955,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1498
+        },
+        "url": "https://t.co/t9QinYcJdJ",
+        "username": "520saber17265",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2122681554937733128",
+    "created_at": "2026-11-19T03:19:06.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:19:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123254714326552646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1444659751355236352",
+          "start": 0,
+          "username": "lcf9111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123254714326552646",
+    "in_reply_to_user_id": "1444659751355236352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123009375795380362",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lcf9111 必须呀！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2122681554937733128",
+        "created_at": "2026-11-19T03:19:06.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:19:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123254714326552646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1444659751355236352",
+              "start": 0,
+              "username": "lcf9111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123254714326552646",
+        "in_reply_to_user_id": "1444659751355236352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123009375795380362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lcf9111 必须呀！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1444659751355236352",
+        "conversation_id": "2122681554937733128",
+        "created_at": "2026-11-18T11:04:13.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123009375795380362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123009375795380362",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122681554937733128",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 小猪是必须要珍惜的！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123254714326552646",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 14,
+          "like_count": 4257,
+          "listed_count": 3,
+          "media_count": 334,
+          "tweet_count": 10082
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-03T13:45:06.000Z",
+        "description": "intp♍️/有精神洁癖/线下和约炮的禁止点赞、转推、评论/男同别私我/有对象的不加/双不加/水瓶座智商低。",
+        "id": "1444659751355236352",
+        "is_identity_verified": false,
+        "location": "m78星云",
+        "most_recent_tweet_id": "2123206743186411611",
+        "name": "路西法（嘴巴粹毒版）",
+        "pinned_tweet_id": "1640765683511296020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1444659751355236352/1633268812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1964569237436977152/kbtEzCQQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 25,
+          "like_count": 3113,
+          "listed_count": 1,
+          "media_count": 1285,
+          "tweet_count": 12544
+        },
+        "url": "",
+        "username": "lcf9111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

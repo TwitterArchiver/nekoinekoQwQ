@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2120915164577116293",
+    "created_at": "2026-11-13T15:54:52.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:54:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121270580557312412"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2108606777516539904",
+          "start": 0,
+          "username": "mahiru08251206"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121270580557312412",
+    "in_reply_to_user_id": "2108606777516539904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121151543261241672",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mahiru08251206 空悲切"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2120915164577116293",
+        "created_at": "2026-11-13T15:54:52.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:54:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121270580557312412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2108606777516539904",
+              "start": 0,
+              "username": "mahiru08251206"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121270580557312412",
+        "in_reply_to_user_id": "2108606777516539904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121151543261241672",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mahiru08251206 空悲切"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108606777516539904",
+        "conversation_id": "2120915164577116293",
+        "created_at": "2026-11-13T08:01:51.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:01:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121151543261241672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121151543261241672",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120915164577116293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 空悲切"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121270580557312412",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 958,
+          "following_count": 14,
+          "like_count": 4155,
+          "listed_count": 3,
+          "media_count": 328,
+          "tweet_count": 9862
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T17:14:57.000Z",
+        "description": "一个无趣的人",
+        "id": "2108606777516539904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121192308653846751",
+        "name": "月光馆蓝莓",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108606777516539904/1793812169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118027867170971648/LPQ_xQY-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 87,
+          "like_count": 104,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 82
+        },
+        "url": "",
+        "username": "mahiru08251206",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

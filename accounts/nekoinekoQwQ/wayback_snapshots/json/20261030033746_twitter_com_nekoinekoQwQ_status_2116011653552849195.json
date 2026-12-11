@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2115863626741613022",
+    "created_at": "2026-10-30T03:37:46.000Z",
+    "display_text_range": [
+      14,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T04:37:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116011653552849195"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1862825645824507904",
+          "start": 0,
+          "username": "ThanksuTrump"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116011653552849195",
+    "in_reply_to_user_id": "1862825645824507904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115914195619418351",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ThanksuTrump 求全世界的人都别和我吵架吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2115863626741613022",
+        "created_at": "2026-10-30T03:37:46.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T04:37:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116011653552849195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1862825645824507904",
+              "start": 0,
+              "username": "ThanksuTrump"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116011653552849195",
+        "in_reply_to_user_id": "1862825645824507904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115914195619418351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ThanksuTrump 求全世界的人都别和我吵架吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862825645824507904",
+        "conversation_id": "2115863626741613022",
+        "created_at": "2026-10-29T21:10:30.000Z",
+        "display_text_range": [
+          14,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T22:10:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115914195619418351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115914195619418351",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115863626741613022",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 突然明白冷暴力，其实是被耗得不行了。一个人要是清静，连玩游戏的时候都不会跟你吵。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116011653552849195",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 14,
+          "like_count": 3866,
+          "listed_count": 3,
+          "media_count": 306,
+          "tweet_count": 9541
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-30T11:47:10.000Z",
+        "description": "P+账号目标每日和蓝朋友互动三百次｜X涨粉必看插件 https://t.co/bqMGr3Irhj｜群 https://t.co/OTWMIguhbw (骗子多不要相信私聊必须X确认身份)｜爱好寻找Alpha｜超级个体 Ai X Crypto｜既懂投资，又懂投机｜看得远，出手准。｜一年出手两三次足矣",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/i/status/20643…",
+                "end": 49,
+                "expanded_url": "http://x.com/i/status/2064367294088888376",
+                "start": 26,
+                "url": "https://t.co/bqMGr3Irhj"
+              },
+              {
+                "display_url": "t.me/+ZWVcAmte3tlmZ…",
+                "end": 75,
+                "expanded_url": "http://t.me/+ZWVcAmte3tlmZjky",
+                "start": 52,
+                "url": "https://t.co/OTWMIguhbw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ZWVcAmte3tlmZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ZWVcAmte3tlmZjky",
+                "start": 0,
+                "url": "https://t.co/lzCH3ZLOum"
+              }
+            ]
+          }
+        },
+        "id": "1862825645824507904",
+        "is_identity_verified": false,
+        "location": "距离你0.08km",
+        "most_recent_tweet_id": "2116011635517366516",
+        "name": "猫投鹰 (鹰哥)",
+        "pinned_tweet_id": "2115926664555442198",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862825645824507904/1759664907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061283513970860032/Ndq5Vqxe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41954,
+          "following_count": 33964,
+          "like_count": 153041,
+          "listed_count": 47,
+          "media_count": 2165,
+          "tweet_count": 53397
+        },
+        "url": "https://t.co/lzCH3ZLOum",
+        "username": "ThanksuTrump",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

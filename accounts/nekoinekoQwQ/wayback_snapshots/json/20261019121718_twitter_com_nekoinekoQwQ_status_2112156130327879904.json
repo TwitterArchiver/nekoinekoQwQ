@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2112156040796270729",
+    "created_at": "2026-10-19T12:17:18.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T13:17:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112156130327879904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2029958801739448320",
+          "start": 0,
+          "username": "rRuruiiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112156130327879904",
+    "in_reply_to_user_id": "2029958801739448320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112156040796270729",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rRuruiiii 对呀…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2112156040796270729",
+        "created_at": "2026-10-19T12:17:18.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:17:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112156130327879904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2029958801739448320",
+              "start": 0,
+              "username": "rRuruiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112156130327879904",
+        "in_reply_to_user_id": "2029958801739448320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112156040796270729",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rRuruiiii 对呀…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029958801739448320",
+        "conversation_id": "2112156040796270729",
+        "created_at": "2026-10-19T12:16:56.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:16:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112156040796270729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nekoinekoqwq/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/nekoinekoqwq/status/2112048729117348145",
+              "start": 4,
+              "url": "https://t.co/pon3Ht2Skk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112156040796270729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112048729117348145",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对呀… https://t.co/pon3Ht2Skk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112156130327879904",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 13,
+          "like_count": 3338,
+          "listed_count": 2,
+          "media_count": 292,
+          "tweet_count": 9160
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-06T16:36:36.000Z",
+        "description": "iiiis 纯",
+        "id": "2029958801739448320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112156040796270729",
+        "name": "LiLi",
+        "pinned_tweet_id": "2108586082350817719",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029959454717067264/TDtaix9__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 18,
+          "like_count": 353,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 246
+        },
+        "url": "",
+        "username": "rRuruiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

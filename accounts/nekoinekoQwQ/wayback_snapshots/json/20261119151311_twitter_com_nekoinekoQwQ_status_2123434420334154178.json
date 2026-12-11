@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2123361893582553551",
+    "created_at": "2026-11-19T15:13:11.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123434420334154178"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1506158518248026113",
+          "start": 0,
+          "username": "KyoTA97"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123434420334154178",
+    "in_reply_to_user_id": "1506158518248026113",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123361893582553551",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KyoTA97 接。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2123335260196990976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeaK1MacAAg4oz.jpg",
+        "width": 744
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2123361893582553551",
+        "created_at": "2026-11-19T15:13:11.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123434420334154178"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1506158518248026113",
+              "start": 0,
+              "username": "KyoTA97"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123434420334154178",
+        "in_reply_to_user_id": "1506158518248026113",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123361893582553551",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KyoTA97 接。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123335260196990976"
+          ]
+        },
+        "author_id": "1506158518248026113",
+        "conversation_id": "2123361893582553551",
+        "created_at": "2026-11-19T10:25:00.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123361893582553551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uzvuBYkwr7",
+              "end": 35,
+              "expanded_url": "https://x.com/KyoTA97/status/2123361893582553551/photo/1",
+              "media_key": "3_2123335260196990976",
+              "start": 12,
+              "url": "https://t.co/uzvuBYkwr7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123361893582553551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123335260196990976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 8859,
+          "like_count": 279,
+          "quote_count": 8,
+          "reply_count": 26,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "这种疯起来最可怕了…… https://t.co/uzvuBYkwr7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123434420334154178",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 979,
+          "following_count": 14,
+          "like_count": 4289,
+          "listed_count": 3,
+          "media_count": 337,
+          "tweet_count": 10149
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-22T06:39:33.000Z",
+        "description": "日常记录癖 × 段子手圣体 × 思维跳跃矛盾体\n看人情、记碎事、偶尔阴暗地想远一步。\n语不惊人死不休。",
+        "id": "1506158518248026113",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123431106536222923",
+        "name": "顾的Idea",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1506158518248026113/1784618729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088463532866277376/rJDXG5Iz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7955,
+          "following_count": 7059,
+          "like_count": 14452,
+          "listed_count": 4,
+          "media_count": 1768,
+          "tweet_count": 15550
+        },
+        "url": "",
+        "username": "KyoTA97",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

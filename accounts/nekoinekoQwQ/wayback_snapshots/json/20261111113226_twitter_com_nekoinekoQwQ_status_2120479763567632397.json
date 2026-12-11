@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2120173117968629877",
+    "created_at": "2026-11-11T11:32:26.000Z",
+    "display_text_range": [
+      16,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T12:32:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120479763567632397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1766382316853530624",
+          "start": 0,
+          "username": "IdrishNaka1451"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120479763567632397",
+    "in_reply_to_user_id": "1766382316853530624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120226449021931560",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IdrishNaka1451 也许吧，因为我觉得我有很多缺点呀，我那天和我朋友吵架，第二天他给我看检测报告，我觉得特别愧疚呀。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2120173117968629877",
+        "created_at": "2026-11-11T11:32:26.000Z",
+        "display_text_range": [
+          16,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:32:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120479763567632397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1766382316853530624",
+              "start": 0,
+              "username": "IdrishNaka1451"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120479763567632397",
+        "in_reply_to_user_id": "1766382316853530624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120226449021931560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IdrishNaka1451 也许吧，因为我觉得我有很多缺点呀，我那天和我朋友吵架，第二天他给我看检测报告，我觉得特别愧疚呀。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1766382316853530624",
+        "conversation_id": "2120173117968629877",
+        "created_at": "2026-11-10T18:45:52.000Z",
+        "display_text_range": [
+          14,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:45:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120226449021931560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120226449021931560",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120173117968629877",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 还有因为思考太通透而绝交的吗？我思考太通透，我是感觉有一些事情还是跟朋友说清楚，互相了解之后更好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120479763567632397",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 14,
+          "like_count": 4072,
+          "listed_count": 3,
+          "media_count": 323,
+          "tweet_count": 9769
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-09T08:36:01.000Z",
+        "description": "｜INFP｜夜猫子｜男｜人多的地方不去｜没有回应的事情，默认放弃｜我说什么都对你不重要",
+        "id": "1766382316853530624",
+        "is_identity_verified": false,
+        "location": "生不带来，死不带去",
+        "most_recent_tweet_id": "2120226888874402192",
+        "name": "亦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766382316853530624/1790984875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116444915420848128/4msed60K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 59,
+          "like_count": 144,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 731
+        },
+        "url": "",
+        "username": "IdrishNaka1451",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

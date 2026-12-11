@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2114362840719216899",
+    "created_at": "2026-10-25T14:32:41.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T15:32:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114364530520473994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2092342345723428864",
+          "start": 0,
+          "username": "LIYUECHIko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114364530520473994",
+    "in_reply_to_user_id": "2092342345723428864",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114362840719216899",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LIYUECHIko 噢噢。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2114362840719216899",
+        "created_at": "2026-10-25T14:32:41.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:32:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114364530520473994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2092342345723428864",
+              "start": 0,
+              "username": "LIYUECHIko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114364530520473994",
+        "in_reply_to_user_id": "2092342345723428864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114362840719216899",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LIYUECHIko 噢噢。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092342345723428864",
+        "conversation_id": "2114362840719216899",
+        "created_at": "2026-10-25T14:25:58.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114362840719216899"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nekoinekoQwQ/s…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/nekoinekoQwQ/status/2114279375172714794",
+              "start": 33,
+              "url": "https://t.co/2J1h5MtrRQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114362840719216899",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114279375172714794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦哦哦哦。原来只是接受脾气吗，我感觉我现在的脾气只有狗才能接受了 https://t.co/2J1h5MtrRQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114364530520473994",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 917,
+          "following_count": 14,
+          "like_count": 3573,
+          "listed_count": 2,
+          "media_count": 301,
+          "tweet_count": 9364
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T20:05:22.000Z",
+        "description": "性取向随机变，想到什么写什么，梦话来着^^\nNG:https://t.co/gnkdp9V9i3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gge31261",
+                "end": 48,
+                "expanded_url": "https://ngl.link/gge31261",
+                "start": 25,
+                "url": "https://t.co/gnkdp9V9i3"
+              }
+            ]
+          }
+        },
+        "id": "2092342345723428864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114362840719216899",
+        "name": "HHHH",
+        "pinned_tweet_id": "2113388003288875208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092342345723428864/1792502561",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112279750622556161/u8sU3knh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 25,
+          "like_count": 9754,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 958
+        },
+        "url": "",
+        "username": "LIYUECHIko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2109923779308863777",
+    "created_at": "2026-10-13T08:26:44.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T09:26:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109923779308863777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2085378464413343744",
+          "start": 3,
+          "username": "xrankwi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109923779308863777",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109862991537881477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xrankwi: 我好想谈恋爱我好想谈恋爱我想抱抱我要死了谁能救救我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2109923779308863777",
+        "created_at": "2026-10-13T08:26:44.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T09:26:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109923779308863777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2085378464413343744",
+              "start": 3,
+              "username": "xrankwi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109923779308863777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109862991537881477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xrankwi: 我好想谈恋爱我好想谈恋爱我想抱抱我要死了谁能救救我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085378464413343744",
+        "conversation_id": "2109862991537881477",
+        "created_at": "2026-10-13T04:25:11.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:25:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109862991537881477"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109862991537881477",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3633,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我好想谈恋爱我好想谈恋爱我想抱抱我要死了谁能救救我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109923779308863777",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 840,
+          "following_count": 13,
+          "like_count": 2893,
+          "listed_count": 2,
+          "media_count": 267,
+          "tweet_count": 8272
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T14:53:18.000Z",
+        "description": "爱してる@aoi__ao11\n我最最最最他妈喜欢的就是あおい，你们这群沙雕一辈子不会懂我的你们知道这男的多可爱吗？？？😠😠😤🙄🙄",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "aoi__ao11"
+              }
+            ]
+          }
+        },
+        "id": "2085378464413343744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109923227258728914",
+        "name": "染染",
+        "pinned_tweet_id": "2105589838430740748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085378464413343744/1791603099",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108283142192926720/WYzKVutW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 36,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 223
+        },
+        "url": "",
+        "username": "xrankwi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

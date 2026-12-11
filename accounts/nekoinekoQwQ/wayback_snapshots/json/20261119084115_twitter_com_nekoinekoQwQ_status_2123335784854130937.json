@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2123333753913450620",
+    "created_at": "2026-11-19T08:41:15.000Z",
+    "display_text_range": [
+      8,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:41:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123335784854130937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2076479202946379776",
+          "start": 0,
+          "username": "ddxivy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123335784854130937",
+    "in_reply_to_user_id": "2076479202946379776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123334219451756811",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ddxivy 我觉得呐，人的缺点在某些时候是为了保护自己的，可能是之前受过伤才会这样，但是呢，有时候缺点在面对其他事情的时候，会成为伤害自己的武器呀，比如焦虑就是一个很好的例子。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2123333753913450620",
+        "created_at": "2026-11-19T08:41:15.000Z",
+        "display_text_range": [
+          8,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:41:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123335784854130937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2076479202946379776",
+              "start": 0,
+              "username": "ddxivy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123335784854130937",
+        "in_reply_to_user_id": "2076479202946379776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123334219451756811",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ddxivy 我觉得呐，人的缺点在某些时候是为了保护自己的，可能是之前受过伤才会这样，但是呢，有时候缺点在面对其他事情的时候，会成为伤害自己的武器呀，比如焦虑就是一个很好的例子。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076479202946379776",
+        "conversation_id": "2123333753913450620",
+        "created_at": "2026-11-19T08:35:02.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:35:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123334219451756811"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123334219451756811",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123333753913450620",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 不理解"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123335784854130937",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 975,
+          "following_count": 14,
+          "like_count": 4268,
+          "listed_count": 3,
+          "media_count": 336,
+          "tweet_count": 10126
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T01:30:52.000Z",
+        "description": "你爱我呀我爱你",
+        "id": "2076479202946379776",
+        "is_identity_verified": false,
+        "location": "白玉京  ",
+        "most_recent_tweet_id": "2123334594787451370",
+        "name": "慢慢的想",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076479202946379776/1794999858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123011078477258752/LSM9y_5L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 5,
+          "like_count": 14,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 83
+        },
+        "url": "",
+        "username": "ddxivy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

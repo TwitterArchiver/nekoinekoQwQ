@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111486906932539568",
+    "created_at": "2026-10-17T16:39:57.000Z",
+    "display_text_range": [
+      24,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:39:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111497455431045306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2017413778036690946",
+          "start": 0,
+          "username": "ttkx8851"
+        },
+        {
+          "end": 23,
+          "id": "2067544079974711296",
+          "start": 10,
+          "username": "Explosiveapk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111497455431045306",
+    "in_reply_to_user_id": "2017413778036690946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111496604532527468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ttkx8851 @Explosiveapk 我哭哭，谢谢你呀(ಥ_ಥ)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111486906932539568",
+        "created_at": "2026-10-17T16:39:57.000Z",
+        "display_text_range": [
+          24,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:39:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111497455431045306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2017413778036690946",
+              "start": 0,
+              "username": "ttkx8851"
+            },
+            {
+              "end": 23,
+              "id": "2067544079974711296",
+              "start": 10,
+              "username": "Explosiveapk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111497455431045306",
+        "in_reply_to_user_id": "2017413778036690946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111496604532527468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ttkx8851 @Explosiveapk 我哭哭，谢谢你呀(ಥ_ಥ)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017413778036690946",
+        "conversation_id": "2111486906932539568",
+        "created_at": "2026-10-17T16:36:34.000Z",
+        "display_text_range": [
+          14,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:36:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111496604532527468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2067544079974711296",
+              "start": 0,
+              "username": "Explosiveapk"
+            },
+            {
+              "end": 27,
+              "id": "1948326838125903872",
+              "start": 14,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111496604532527468",
+        "in_reply_to_user_id": "2067544079974711296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111486906932539568",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Explosiveapk @nekoinekoQwQ 我带你到世界尽头了，比游乐园好玩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111497455431045306",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 13,
+          "like_count": 3169,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8851
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-31T01:45:24.000Z",
+        "description": "✈️已飞0个国家｜🇨🇳留子 ｜加里敦offer ｜男女混血｜华籍华人｜🌎梦想是环游世界｜\n 💵个人存款0.0000001百万｜座驾🐃\n🥇PDD资深买手｜🎫 Imxbc品鉴师 ｜雅思托福没考｜清华北大没上\n💳国家级证件持有者 ｜🏆诺贝尔物理学奖觊觎者 \n商务合作:合作 s\n 熟练掌握🇨🇳语言｜",
+        "id": "2017413778036690946",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2111497460128653606",
+        "name": "天黄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017413778036690946/1771992191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026507182876012549/SlyhJq17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 42,
+          "like_count": 411,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 267
+        },
+        "url": "",
+        "username": "ttkx8851",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T09:47:35.000Z",
+        "description": "研究 AI丨观察互联网丨顺便研究人类\n偶尔认真丨偶尔发疯丨鬼灭之刃",
+        "id": "2067544079974711296",
+        "is_identity_verified": false,
+        "location": "鬼灭之刃锻刀匠村",
+        "most_recent_tweet_id": "2111494187074093401",
+        "name": "EA·炼狱·GPT",
+        "pinned_tweet_id": "2111375058707100047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067544079974711296/1783175187",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088595182195486720/ZK8k1xPP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 718,
+          "following_count": 652,
+          "like_count": 2783,
+          "listed_count": 0,
+          "media_count": 404,
+          "tweet_count": 2988
+        },
+        "url": "",
+        "username": "Explosiveapk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

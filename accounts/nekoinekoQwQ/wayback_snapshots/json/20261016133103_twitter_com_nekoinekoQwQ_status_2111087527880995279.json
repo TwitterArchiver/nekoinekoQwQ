@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2110390745756729840",
+    "created_at": "2026-10-16T13:31:03.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:31:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111087527880995279"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1820806967000223744",
+          "start": 0,
+          "username": "huimou322512"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111087527880995279",
+    "in_reply_to_user_id": "1820806967000223744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111028037261402177",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huimou322512 我哭了呀ಥ_ಥ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2110390745756729840",
+        "created_at": "2026-10-16T13:31:03.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:31:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111087527880995279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1820806967000223744",
+              "start": 0,
+              "username": "huimou322512"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111087527880995279",
+        "in_reply_to_user_id": "1820806967000223744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111028037261402177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huimou322512 我哭了呀ಥ_ಥ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1820806967000223744",
+        "conversation_id": "2110390745756729840",
+        "created_at": "2026-10-16T09:34:39.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111028037261402177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111028037261402177",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110390745756729840",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 有点太多了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111087527880995279",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 857,
+          "following_count": 13,
+          "like_count": 3103,
+          "listed_count": 2,
+          "media_count": 279,
+          "tweet_count": 8645
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-06T12:59:56.000Z",
+        "description": "一个爬宠爱好者 爬虫ペット愛好者\n可以跟我互fo 扩列 私信看见会回的\n信箱 https://t.co/ERxOJFsuY7\n日语 理科",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huimou322512",
+                "end": 62,
+                "expanded_url": "https://ngl.link/huimou322512",
+                "start": 39,
+                "url": "https://t.co/ERxOJFsuY7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huimou322512",
+                "end": 23,
+                "expanded_url": "https://ngl.link/huimou322512",
+                "start": 0,
+                "url": "https://t.co/ERxOJFsuY7"
+              }
+            ]
+          }
+        },
+        "id": "1820806967000223744",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2111028037261402177",
+        "name": "huimou",
+        "pinned_tweet_id": "2065027519712317735",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820806967000223744/1753884495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950549156503973888/hFptIMUI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 32,
+          "like_count": 183,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 811
+        },
+        "url": "https://t.co/ERxOJFsuY7",
+        "username": "huimou322512",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2128461458786894275",
+    "created_at": "2026-12-04T02:01:24.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T03:01:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128670975592128691"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2037958571317485568",
+          "start": 0,
+          "username": "lei1283011"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128670975592128691",
+    "in_reply_to_user_id": "2037958571317485568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128550701202808885",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lei1283011 咯叽咯叽"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2128461458786894275",
+        "created_at": "2026-12-04T02:01:24.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T03:01:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128670975592128691"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2037958571317485568",
+              "start": 0,
+              "username": "lei1283011"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128670975592128691",
+        "in_reply_to_user_id": "2037958571317485568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128550701202808885",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei1283011 咯叽咯叽"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037958571317485568",
+        "conversation_id": "2128461458786894275",
+        "created_at": "2026-12-03T18:03:28.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:03:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128550701202808885"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128550701202808885",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128461458786894275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 我是外星人👽👽👽👽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128670975592128691",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1024,
+          "following_count": 15,
+          "like_count": 4678,
+          "listed_count": 3,
+          "media_count": 359,
+          "tweet_count": 10732
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T18:23:07.000Z",
+        "description": "06双子ENFJ  \n保持微笑\n别被情绪左右\nhttps://t.co/x7bDXh9vKG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thirty12724",
+                "end": 46,
+                "expanded_url": "https://ngl.link/thirty12724",
+                "start": 23,
+                "url": "https://t.co/x7bDXh9vKG"
+              }
+            ]
+          }
+        },
+        "id": "2037958571317485568",
+        "is_identity_verified": false,
+        "location": "黑龙江",
+        "most_recent_tweet_id": "2128550701202808885",
+        "name": "清水可鉴真心",
+        "pinned_tweet_id": "2097708764560245248",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037958571317485568/1775332658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119078460220182528/AsREYo7D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 430,
+          "like_count": 7002,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1424
+        },
+        "url": "",
+        "username": "lei1283011",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

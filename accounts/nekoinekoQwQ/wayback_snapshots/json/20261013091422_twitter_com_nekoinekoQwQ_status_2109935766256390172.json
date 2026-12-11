@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2109891231782523190",
+    "created_at": "2026-10-13T09:14:22.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:14:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109935766256390172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1955916052925452288",
+          "start": 0,
+          "username": "berrybun_04"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109935766256390172",
+    "in_reply_to_user_id": "1955916052925452288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109891231782523190",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@berrybun_04 我恨有钱人"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 726,
+        "media_key": "3_2109891220667568128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfW4vKbEAAlRFZ.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2109891231782523190",
+        "created_at": "2026-10-13T09:14:22.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:14:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109935766256390172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1955916052925452288",
+              "start": 0,
+              "username": "berrybun_04"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109935766256390172",
+        "in_reply_to_user_id": "1955916052925452288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109891231782523190",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@berrybun_04 我恨有钱人"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109891220667568128"
+          ]
+        },
+        "author_id": "1955916052925452288",
+        "conversation_id": "2109891231782523190",
+        "created_at": "2026-10-13T06:17:24.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:17:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109891231782523190"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9UfHP3QwxQ",
+              "end": 26,
+              "expanded_url": "https://x.com/berrybun_04/status/2109891231782523190/photo/1",
+              "media_key": "3_2109891220667568128",
+              "start": 3,
+              "url": "https://t.co/9UfHP3QwxQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109891231782523190",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109891220667568128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 40940,
+          "like_count": 1322,
+          "quote_count": 8,
+          "reply_count": 30,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "我： https://t.co/9UfHP3QwxQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109935766256390172",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 838,
+          "following_count": 13,
+          "like_count": 2893,
+          "listed_count": 2,
+          "media_count": 267,
+          "tweet_count": 8279
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T08:55:10.000Z",
+        "description": "我好呆萌 好想哭\n另一个我@fadai202202",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "fadai202202"
+              }
+            ]
+          }
+        },
+        "id": "1955916052925452288",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2109897265150370115",
+        "name": "呆呆",
+        "pinned_tweet_id": "2102689485352050965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955916052925452288/1776340004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053627084942258176/hlAO1A4E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5964,
+          "following_count": 1,
+          "like_count": 522,
+          "listed_count": 5,
+          "media_count": 116,
+          "tweet_count": 927
+        },
+        "url": "",
+        "username": "berrybun_04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

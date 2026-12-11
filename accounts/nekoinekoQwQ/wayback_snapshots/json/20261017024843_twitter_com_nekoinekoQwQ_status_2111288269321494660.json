@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111159162449375583",
+    "created_at": "2026-10-17T02:48:43.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T03:48:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111288269321494660"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1908227405527080961",
+          "start": 0,
+          "username": "Camunoki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111288269321494660",
+    "in_reply_to_user_id": "1908227405527080961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111159162449375583",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Camunoki 名字好评，还有就是，我本来不是一个会嫉妒的人啊！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111159162449375583",
+        "created_at": "2026-10-17T02:48:43.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:48:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111288269321494660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1908227405527080961",
+              "start": 0,
+              "username": "Camunoki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111288269321494660",
+        "in_reply_to_user_id": "1908227405527080961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111159162449375583",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Camunoki 名字好评，还有就是，我本来不是一个会嫉妒的人啊！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908227405527080961",
+        "conversation_id": "2111159162449375583",
+        "created_at": "2026-10-16T18:15:42.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:15:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111159162449375583"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nekoinekoqwq/s…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/nekoinekoqwq/status/2111129617683947800",
+              "start": 15,
+              "url": "https://t.co/vrqZjgd12Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111159162449375583",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 177,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111129617683947800",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我本來不是一個會嫉妒的人啊！ https://t.co/vrqZjgd12Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111288269321494660",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 13,
+          "like_count": 3121,
+          "listed_count": 2,
+          "media_count": 279,
+          "tweet_count": 8708
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-04T18:37:29.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/camunoki",
+                "end": 23,
+                "expanded_url": "https://ngl.link/camunoki",
+                "start": 0,
+                "url": "https://t.co/riCSGj76YF"
+              }
+            ]
+          }
+        },
+        "id": "1908227405527080961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111185494587629618",
+        "name": "銀色戰車",
+        "pinned_tweet_id": "2025606201581649969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908227405527080961/1771576610",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948137354637742080/zsserxsP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 968,
+          "like_count": 33105,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 5835
+        },
+        "url": "https://t.co/riCSGj76YF",
+        "username": "Camunoki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127430176925708288"
+      ]
+    },
+    "author_id": "1948326838125903872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2127430186010591540",
+    "created_at": "2026-11-30T15:50:56.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:50:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127430186010591540"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vQu3YDnl6v",
+          "end": 94,
+          "expanded_url": "https://x.com/nekoinekoQwQ/status/2127430186010591540/photo/1",
+          "media_key": "3_2127430176925708288",
+          "start": 71,
+          "url": "https://t.co/vQu3YDnl6v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127430186010591540",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127430176925708288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "既然看到了，我将会说，无聊了听听歌，看看抖音，红果，吃东西，出去散步或者看番，发呆也是一个很好的选择，或者逛逛购物软件吧(&gt;ω･)ﾉ🛒 https://t.co/vQu3YDnl6v"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 727,
+        "media_key": "3_2127430176925708288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYmeWwacAAR2PU.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127430176925708288"
+          ]
+        },
+        "author_id": "1948326838125903872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2127430186010591540",
+        "created_at": "2026-11-30T15:50:56.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127430186010591540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vQu3YDnl6v",
+              "end": 94,
+              "expanded_url": "https://x.com/nekoinekoQwQ/status/2127430186010591540/photo/1",
+              "media_key": "3_2127430176925708288",
+              "start": 71,
+              "url": "https://t.co/vQu3YDnl6v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127430186010591540",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127430176925708288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "既然看到了，我将会说，无聊了听听歌，看看抖音，红果，吃东西，出去散步或者看番，发呆也是一个很好的选择，或者逛逛购物软件吧(&gt;ω･)ﾉ🛒 https://t.co/vQu3YDnl6v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127430186010591540",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 14,
+          "like_count": 4493,
+          "listed_count": 3,
+          "media_count": 351,
+          "tweet_count": 10498
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2118733876910788844",
+    "created_at": "2026-11-06T15:59:44.000Z",
+    "display_text_range": [
+      12,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T16:59:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118735088850706724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2037958571317485568",
+          "start": 0,
+          "username": "lei1283011"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118735088850706724",
+    "in_reply_to_user_id": "2037958571317485568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118734748990472421",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lei1283011 老婆你终于舍得回家来看看我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2118733876910788844",
+        "created_at": "2026-11-06T15:59:44.000Z",
+        "display_text_range": [
+          12,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:59:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118735088850706724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2037958571317485568",
+              "start": 0,
+              "username": "lei1283011"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118735088850706724",
+        "in_reply_to_user_id": "2037958571317485568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118734748990472421",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lei1283011 老婆你终于舍得回家来看看我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037958571317485568",
+        "conversation_id": "2118733876910788844",
+        "created_at": "2026-11-06T15:58:23.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:58:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118734748990472421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118734748990472421",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118733876910788844",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 王者归来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118735088850706724",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 14,
+          "like_count": 4014,
+          "listed_count": 3,
+          "media_count": 319,
+          "tweet_count": 9697
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T18:23:07.000Z",
+        "description": "06双子ENFJ  179写180会不会被说很装😜\nhttps://t.co/x7bDXh9vKG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thirty12724",
+                "end": 49,
+                "expanded_url": "https://ngl.link/thirty12724",
+                "start": 26,
+                "url": "https://t.co/x7bDXh9vKG"
+              }
+            ]
+          }
+        },
+        "id": "2037958571317485568",
+        "is_identity_verified": false,
+        "location": "黑龙江",
+        "most_recent_tweet_id": "2118734748990472421",
+        "name": "清水可鉴真心",
+        "pinned_tweet_id": "2097708764560245248",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037958571317485568/1775332658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041213458209980416/iOkI_uQj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 353,
+          "like_count": 3419,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 1027
+        },
+        "url": "",
+        "username": "lei1283011",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

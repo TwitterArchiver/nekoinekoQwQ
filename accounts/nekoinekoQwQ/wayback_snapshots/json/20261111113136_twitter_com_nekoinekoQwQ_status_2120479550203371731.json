@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2120173117968629877",
+    "created_at": "2026-11-11T11:31:36.000Z",
+    "display_text_range": [
+      10,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T12:31:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120479550203371731"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1759183834959257600",
+          "start": 0,
+          "username": "xian13ye"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120479550203371731",
+    "in_reply_to_user_id": "1759183834959257600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120176434601775498",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xian13ye 感受不到是正常的呀，我是地雷又不是没素质。哎呀，我现在都不知道怎么说了，好内个呀。算了，至少他现在愿意刷短视频。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2120173117968629877",
+        "created_at": "2026-11-11T11:31:36.000Z",
+        "display_text_range": [
+          10,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120479550203371731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1759183834959257600",
+              "start": 0,
+              "username": "xian13ye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120479550203371731",
+        "in_reply_to_user_id": "1759183834959257600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120176434601775498",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xian13ye 感受不到是正常的呀，我是地雷又不是没素质。哎呀，我现在都不知道怎么说了，好内个呀。算了，至少他现在愿意刷短视频。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1759183834959257600",
+        "conversation_id": "2120173117968629877",
+        "created_at": "2026-11-10T15:27:07.000Z",
+        "display_text_range": [
+          14,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:27:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120176434601775498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120176434601775498",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120173117968629877",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 第一：小泪，我只能说你遇人不淑，你的前任为什么要骗你呢？他要是真的对你好，不会骗你的。\n第二：你怎么又地雷上了？为什么我感觉不到啊？\n第三：你这个朋友给他点时间等等看吧，因为每个人都不一样。不过你最好去干预一下，也不要过多，不然我怕控制不住局面。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120479550203371731",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 14,
+          "like_count": 4072,
+          "listed_count": 3,
+          "media_count": 323,
+          "tweet_count": 9768
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-18T11:51:43.000Z",
+        "description": "喜欢交朋友，也喜欢聊天，欢迎各位匿名给我发消息哟，匿名发的消息我都会回滴 o(^▽^)o https://t.co/yeJUvgs9mu，正常人关注我 我都会回关的\n（可以直接给我发私信滴鸭₍•ʚ•₎，只不过我不会随便给别人发私信，我感觉这个行为不知道好还是不好，所以我一般会在别人帖下面先聊几句或者说一下再发）",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xian13ye/bit",
+                "end": 68,
+                "expanded_url": "https://ngl.link/xian13ye/bit",
+                "start": 45,
+                "url": "https://t.co/yeJUvgs9mu"
+              }
+            ]
+          }
+        },
+        "id": "1759183834959257600",
+        "is_identity_verified": false,
+        "location": "岭南",
+        "most_recent_tweet_id": "2120215931372613817",
+        "name": "十三",
+        "pinned_tweet_id": "2118931529543860325",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1759183834959257600/1786390811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113201982424977408/_Dgni6Bt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 103,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "xian13ye",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

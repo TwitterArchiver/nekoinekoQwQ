@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2130354574515229109",
+    "created_at": "2026-12-08T18:24:36.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T19:24:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130367960762188216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "980676817567625216",
+          "start": 0,
+          "username": "GuwonanyiN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130367960762188216",
+    "in_reply_to_user_id": "980676817567625216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130356628197347622",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GuwonanyiN 唉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2130354574515229109",
+        "created_at": "2026-12-08T18:24:36.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T19:24:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130367960762188216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "980676817567625216",
+              "start": 0,
+              "username": "GuwonanyiN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130367960762188216",
+        "in_reply_to_user_id": "980676817567625216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130356628197347622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GuwonanyiN 唉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "980676817567625216",
+        "conversation_id": "2130354574515229109",
+        "created_at": "2026-12-08T17:39:34.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130356628197347622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130356628197347622",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130354574515229109",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 抱抱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130367960762188216",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1037,
+          "following_count": 14,
+          "like_count": 4836,
+          "listed_count": 3,
+          "media_count": 369,
+          "tweet_count": 11059
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-02T05:22:28.000Z",
+        "description": "宅💥/纯爱/足控/馋美好的肉体👅 🎮光遇/蛋仔/洲/铲/吃鸡/永劫/屁股先锋",
+        "id": "980676817567625216",
+        "is_identity_verified": false,
+        "location": "💕gz",
+        "most_recent_tweet_id": "2130367896182518153",
+        "name": "GG🚼",
+        "pinned_tweet_id": "1512716609562951680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/980676817567625216/1522698755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1661139847241760768/6abnCGXe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 2482,
+          "like_count": 1626,
+          "listed_count": 2,
+          "media_count": 363,
+          "tweet_count": 11310
+        },
+        "url": "",
+        "username": "GuwonanyiN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

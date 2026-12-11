@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111702364369625306",
+    "created_at": "2026-10-18T06:25:13.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T07:25:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111705140206186689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086026730356305920",
+          "start": 0,
+          "username": "Strazhi0087"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111705140206186689",
+    "in_reply_to_user_id": "2086026730356305920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111703289268215839",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Strazhi0087 我同意了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111702364369625306",
+        "created_at": "2026-10-18T06:25:13.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:25:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111705140206186689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086026730356305920",
+              "start": 0,
+              "username": "Strazhi0087"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111705140206186689",
+        "in_reply_to_user_id": "2086026730356305920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111703289268215839",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Strazhi0087 我同意了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086026730356305920",
+        "conversation_id": "2111702364369625306",
+        "created_at": "2026-10-18T06:17:52.000Z",
+        "display_text_range": [
+          14,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T07:17:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111703289268215839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111703289268215839",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111702364369625306",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 请各大快餐店把自己的拿手菜品配方交给华莱士，然后让他们按照华莱士的原价出售"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111705140206186689",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 13,
+          "like_count": 3253,
+          "listed_count": 2,
+          "media_count": 290,
+          "tweet_count": 9028
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T09:49:24.000Z",
+        "description": "大家可以叫我长岩呀\n06 entp♊/健身/二次元/特摄/话痨/重力系\n（这样标榜自己会不会太吓人了）/欢迎私信和互动呀，已深度思考0秒并回复",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/strazhi0087",
+                "end": 23,
+                "expanded_url": "https://ngl.link/strazhi0087",
+                "start": 0,
+                "url": "https://t.co/BFbJCZoXpL"
+              }
+            ]
+          }
+        },
+        "id": "2086026730356305920",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111703346419794306",
+        "name": "诶嘿嘿嘿（减脂版）",
+        "pinned_tweet_id": "2111225608579743827",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086026730356305920/1791945515",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109664054256300032/e3jfXbel_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 67,
+          "like_count": 414,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 331
+        },
+        "url": "https://t.co/BFbJCZoXpL",
+        "username": "Strazhi0087",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

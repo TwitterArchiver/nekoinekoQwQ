@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116589795509960704"
+      ]
+    },
+    "author_id": "1948326838125903872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2116589803982508163",
+    "created_at": "2026-10-31T17:55:08.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T18:55:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116589803982508163"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SLRyoKcdRi",
+          "end": 51,
+          "expanded_url": "https://x.com/nekoinekoQwQ/status/2116589803982508163/photo/1",
+          "media_key": "3_2116589795509960704",
+          "start": 28,
+          "url": "https://t.co/SLRyoKcdRi"
+        },
+        {
+          "display_url": "x.com/dddw520123/sta…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/dddw520123/status/2116369074100085002",
+          "start": 52,
+          "url": "https://t.co/NCaifQM9yP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116589803982508163",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116589795509960704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116369074100085002",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我和我朋友真的听了一万多首，而且不是刻意挂的。很震惊😱 https://t.co/SLRyoKcdRi https://t.co/NCaifQM9yP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 210,
+        "media_key": "3_2116589795509960704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-jNHCWgAAMxv1.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116589795509960704"
+          ]
+        },
+        "author_id": "1948326838125903872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2116589803982508163",
+        "created_at": "2026-10-31T17:55:08.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:55:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116589803982508163"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SLRyoKcdRi",
+              "end": 51,
+              "expanded_url": "https://x.com/nekoinekoQwQ/status/2116589803982508163/photo/1",
+              "media_key": "3_2116589795509960704",
+              "start": 28,
+              "url": "https://t.co/SLRyoKcdRi"
+            },
+            {
+              "display_url": "x.com/dddw520123/sta…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/dddw520123/status/2116369074100085002",
+              "start": 52,
+              "url": "https://t.co/NCaifQM9yP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116589803982508163",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116589795509960704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116369074100085002",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我和我朋友真的听了一万多首，而且不是刻意挂的。很震惊😱 https://t.co/SLRyoKcdRi https://t.co/NCaifQM9yP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010190899989622786",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2116369074100085002",
+        "created_at": "2026-10-31T03:18:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T04:18:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116369074100085002"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116369074100085002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3451,
+          "like_count": 163,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "大家不要把一两个聊得投机的夜晚，当作遇见真爱的象征。诚然，关系的升华有时只在一两个夜晚，甚至只是一瞬间。但一段健康的感情更应该经得起时间的考验，它不害怕激烈的争吵，也扛得住平淡的空白。别急着仓促确立关系，如果这份缘分真的属于你，它一定等得起你们一起吃的一百顿饭，一起听过的一万首歌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116589803982508163",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 951,
+          "following_count": 14,
+          "like_count": 3908,
+          "listed_count": 3,
+          "media_count": 310,
+          "tweet_count": 9615
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T03:24:04.000Z",
+        "description": "我就是个蛋，别跟蛋计较\n不互fo\n文案可以拿 大部分都是自己找的 谢谢你们的喜欢！\n猎奇提问环节：https://t.co/xVvbNkC7tP",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/dd46468",
+                "end": 72,
+                "expanded_url": "https://ngl.link/dd46468",
+                "start": 49,
+                "url": "https://t.co/xVvbNkC7tP"
+              }
+            ]
+          }
+        },
+        "id": "2010190899989622786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116573019137245245",
+        "name": "蛋蛋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010190899989622786/1768103185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110767188298878981/11mjxVQI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 26,
+          "like_count": 203,
+          "listed_count": 2,
+          "media_count": 24,
+          "tweet_count": 291
+        },
+        "url": "",
+        "username": "dddw520123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

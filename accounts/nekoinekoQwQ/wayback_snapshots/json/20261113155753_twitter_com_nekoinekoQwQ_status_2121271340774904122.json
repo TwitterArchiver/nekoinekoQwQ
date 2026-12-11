@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2120770414913982759",
+    "created_at": "2026-11-13T15:57:53.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:57:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121271340774904122"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2118713346174455808",
+          "start": 0,
+          "username": "jjtrbe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121271340774904122",
+    "in_reply_to_user_id": "2118713346174455808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120849124602122744",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jjtrbe 超级帅。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2120770414913982759",
+        "created_at": "2026-11-13T15:57:53.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:57:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121271340774904122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2118713346174455808",
+              "start": 0,
+              "username": "jjtrbe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121271340774904122",
+        "in_reply_to_user_id": "2118713346174455808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120849124602122744",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jjtrbe 超级帅。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118713346174455808",
+        "conversation_id": "2120770414913982759",
+        "created_at": "2026-11-12T12:00:09.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:00:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120849124602122744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120849124602122744",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120770414913982759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 甲贺忍蛙，回应我的羁绊吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121271340774904122",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 958,
+          "following_count": 14,
+          "like_count": 4158,
+          "listed_count": 3,
+          "media_count": 328,
+          "tweet_count": 9877
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-06T14:34:27.000Z",
+        "description": "相逢的意义在于照亮彼此，不然的话，一个人喝茶也很浪漫，一个人吹风也很清醒。缘分本来就稀薄寡淡，相伴一程已是万分感激，没有什么东西是一成不变的，没有谁能一直陪着谁...",
+        "id": "2118713346174455808",
+        "is_identity_verified": false,
+        "location": "圣芙蕾雅学院的木叶村",
+        "most_recent_tweet_id": "2121258104000065882",
+        "name": "宇智波斑【木叶创立】",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120084454106624005/E0coVr0q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 118,
+          "like_count": 306,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "jjtrbe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

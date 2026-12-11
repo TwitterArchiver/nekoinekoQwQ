@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2112048729117348145",
+    "created_at": "2026-10-19T12:16:50.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T13:16:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112156013784895957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1593673511188320256",
+          "start": 0,
+          "username": "DYG39193480"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112156013784895957",
+    "in_reply_to_user_id": "1593673511188320256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112155527727976463",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DYG39193480 是呀 TT 完全正解"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2112048729117348145",
+        "created_at": "2026-10-19T12:16:50.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:16:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112156013784895957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1593673511188320256",
+              "start": 0,
+              "username": "DYG39193480"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112156013784895957",
+        "in_reply_to_user_id": "1593673511188320256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112155527727976463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DYG39193480 是呀 TT 完全正解"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1593673511188320256",
+        "conversation_id": "2112048729117348145",
+        "created_at": "2026-10-19T12:14:54.000Z",
+        "display_text_range": [
+          14,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:14:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112155527727976463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112155527727976463",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112154723486928971",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 是的呀，也害怕发现自己真的做不到\n其实很多人没有意识到 安慰这件事 只有相互熟悉了解的，至少是“普通朋友”的关系 才会真正有用\n比如听陌生人发一大堆消息都不如喜欢的人一句“没关系，我在呢”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112156013784895957",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 13,
+          "like_count": 3337,
+          "listed_count": 2,
+          "media_count": 292,
+          "tweet_count": 9159
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-18T18:33:28.000Z",
+        "description": "温柔的人什么也得不到。。。\n我不想当好人了\n好吧我只是说说。。痛苦依旧会延续\n这是一个 善良温柔是弱点的世界",
+        "id": "1593673511188320256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112155527727976463",
+        "name": "给出的爱像是垃圾",
+        "pinned_tweet_id": "2111804774324875316",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1593673511188320256/1792313937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1820925217754988544/2s4ZKxTI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 17,
+          "like_count": 2091,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 292
+        },
+        "url": "",
+        "username": "DYG39193480",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

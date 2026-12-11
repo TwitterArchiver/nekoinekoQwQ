@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2111497169681441130",
+    "created_at": "2026-10-17T17:22:23.000Z",
+    "display_text_range": [
+      17,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:22:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111508132908441980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1661338488833449986",
+          "start": 0,
+          "username": "Raymond12398886"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111508132908441980",
+    "in_reply_to_user_id": "1661338488833449986",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111507610893750365",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raymond12398886 你拿砖头砸死欺负我的人吧，小雷上呀！冲呀！ヽ(`Д´)ﾉ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 453,
+        "media_key": "3_2111507603436236801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2U-mNacAEdSAK.jpg",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2111497169681441130",
+        "created_at": "2026-10-17T17:22:23.000Z",
+        "display_text_range": [
+          17,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:22:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111508132908441980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1661338488833449986",
+              "start": 0,
+              "username": "Raymond12398886"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111508132908441980",
+        "in_reply_to_user_id": "1661338488833449986",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111507610893750365",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raymond12398886 你拿砖头砸死欺负我的人吧，小雷上呀！冲呀！ヽ(`Д´)ﾉ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111507603436236801"
+          ]
+        },
+        "author_id": "1661338488833449986",
+        "conversation_id": "2111497169681441130",
+        "created_at": "2026-10-17T17:20:19.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:20:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111507610893750365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oQDrhnXmTK",
+              "end": 47,
+              "expanded_url": "https://x.com/Raymond12398886/status/2111507610893750365/photo/1",
+              "media_key": "3_2111507603436236801",
+              "start": 24,
+              "url": "https://t.co/oQDrhnXmTK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111507610893750365",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111507603436236801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111497169681441130",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 小淚我辦法了^▽^ https://t.co/oQDrhnXmTK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111508132908441980",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 13,
+          "like_count": 3190,
+          "listed_count": 2,
+          "media_count": 287,
+          "tweet_count": 8897
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-24T11:49:10.000Z",
+        "description": "19yo, he/him\n十九歲, XY, 小雷\nyeah im english and mandarin hybrid.\n一個英文中文都碰的複雜帳號\ndm me if u want\n私訊完全開放",
+        "id": "1661338488833449986",
+        "is_identity_verified": false,
+        "location": "taiwan",
+        "most_recent_tweet_id": "2111508120438817165",
+        "name": "rayray/小雷",
+        "pinned_tweet_id": "2106703865269919860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1661338488833449986/1790590590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104515538982674432/t1KC7Ixf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 1528,
+          "like_count": 3021,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "Raymond12398886",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

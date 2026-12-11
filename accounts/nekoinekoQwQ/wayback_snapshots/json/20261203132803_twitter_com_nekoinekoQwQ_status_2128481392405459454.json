@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2128461458786894275",
+    "created_at": "2026-12-03T13:28:03.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T14:28:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128481392405459454"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1362445535240622082",
+          "start": 0,
+          "username": "gugugulululul"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128481392405459454",
+    "in_reply_to_user_id": "1362445535240622082",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128469866806149355",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gugugulululul 何意味◔‸◔?"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1734,
+        "media_key": "3_2128469853770280961",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnYDg0a8AEefnz.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2128461458786894275",
+        "created_at": "2026-12-03T13:28:03.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:28:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128481392405459454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1362445535240622082",
+              "start": 0,
+              "username": "gugugulululul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128481392405459454",
+        "in_reply_to_user_id": "1362445535240622082",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128469866806149355",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gugugulululul 何意味◔‸◔?"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128469853770280961"
+          ]
+        },
+        "author_id": "1362445535240622082",
+        "conversation_id": "2128461458786894275",
+        "created_at": "2026-12-03T12:42:15.000Z",
+        "display_text_range": [
+          13,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:42:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128469866806149355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NJPgaWCDVK",
+              "end": 37,
+              "expanded_url": "https://x.com/gugugulululul/status/2128469866806149355/photo/1",
+              "media_key": "3_2128469853770280961",
+              "start": 14,
+              "url": "https://t.co/NJPgaWCDVK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128469866806149355",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128469853770280961"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128461458786894275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ https://t.co/NJPgaWCDVK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128481392405459454",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 15,
+          "like_count": 4646,
+          "listed_count": 3,
+          "media_count": 357,
+          "tweet_count": 10678
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-18T16:55:12.000Z",
+        "description": "男",
+        "id": "1362445535240622082",
+        "is_identity_verified": false,
+        "location": "Chuo-ku, Tokyo",
+        "most_recent_tweet_id": "2128477347791999065",
+        "name": "foreword",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362445535240622082/1615105720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774982427372593152/ycB_ry-2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 519,
+          "like_count": 911,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 298
+        },
+        "url": "",
+        "username": "gugugulululul",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

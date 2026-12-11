@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1948326838125903872",
+    "conversation_id": "2123073757715775817",
+    "created_at": "2026-11-19T03:17:11.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:17:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123254230471585996"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2092459603514830849",
+          "start": 0,
+          "username": "DonkZmjjkkDonk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123254230471585996",
+    "in_reply_to_user_id": "2092459603514830849",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123079470970212714",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DonkZmjjkkDonk 我不是女同咪（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948326838125903872",
+        "conversation_id": "2123073757715775817",
+        "created_at": "2026-11-19T03:17:11.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123254230471585996"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2092459603514830849",
+              "start": 0,
+              "username": "DonkZmjjkkDonk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123254230471585996",
+        "in_reply_to_user_id": "2092459603514830849",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123079470970212714",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DonkZmjjkkDonk 我不是女同咪（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092459603514830849",
+        "conversation_id": "2123073757715775817",
+        "created_at": "2026-11-18T15:42:45.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:42:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123079470970212714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948326838125903872",
+              "start": 0,
+              "username": "nekoinekoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123079470970212714",
+        "in_reply_to_user_id": "1948326838125903872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123073757715775817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoinekoQwQ 那她好像还挺幸福的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T10:18:25.000Z",
+        "description": "文字是贫瘠的 我想你能懂得我的眼泪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nekomeow34859",
+                "end": 23,
+                "expanded_url": "https://ngl.link/nekomeow34859",
+                "start": 0,
+                "url": "https://t.co/USF8SLJm2Z"
+              }
+            ]
+          }
+        },
+        "id": "1948326838125903872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123254230471585996",
+        "name": "泪",
+        "pinned_tweet_id": "2064245952983220577",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948326838125903872/1773754890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028049373649854464/0l_zZzCn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 974,
+          "following_count": 14,
+          "like_count": 4251,
+          "listed_count": 3,
+          "media_count": 334,
+          "tweet_count": 10078
+        },
+        "url": "https://t.co/USF8SLJm2Z",
+        "username": "nekoinekoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T03:50:57.000Z",
+        "description": "10 喜好Phi,Mai,三角篓子等\n喜爱追番\n纯分享日常",
+        "id": "2092459603514830849",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2123195246549024856",
+        "name": "是柠檬喵～",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092459603514830849/1792651592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113159999698710528/bpvLw5FK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 39,
+          "like_count": 74,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "DonkZmjjkkDonk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
